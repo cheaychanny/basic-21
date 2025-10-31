@@ -1,0 +1,21 @@
+.wrapper{
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto auto;
+    gap: 1em;
+}
+header, footer{
+    background-color: aquamarine;
+}
+main{
+    height: 800px;
+    background-color: blue;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr;
+    gap: 1em;
+}
+section{
+    height: fit-content;
+    background-color: coral;
+}
